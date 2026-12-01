@@ -1,6 +1,6 @@
 # Data dictionary: City building permits (Chicago, Seattle, Austin)
 
-Files: [`latest.csv`](https://raw.githubusercontent.com/Mamoo85/apify-actor-samples/main/building-permits-leads/latest.csv) and [`latest.json`](https://raw.githubusercontent.com/Mamoo85/apify-actor-samples/main/building-permits-leads/latest.json) (60 rows, refreshed weekly, last pull 2026-11-24T11:40:22Z). The older [`sample.csv`](./sample.csv) is kept as it was.
+Files: [`latest.csv`](https://raw.githubusercontent.com/Mamoo85/apify-actor-samples/main/building-permits-leads/latest.csv) and [`latest.json`](https://raw.githubusercontent.com/Mamoo85/apify-actor-samples/main/building-permits-leads/latest.json) (60 rows, refreshed weekly, last pull 2026-12-01T11:40:26Z). The older [`sample.csv`](./sample.csv) is kept as it was.
 
 Source actor (Apify Store): https://apify.com/transparent_meteorite/building-permits-leads
 Data origin: City open-data portals (Chicago, Seattle, Austin)
@@ -22,13 +22,13 @@ Contact details (emails, phones), street addresses and personal-name fields are 
 | `applicationDate` | date | Application date. |
 | `issueDate` | date | Issue date. |
 | `recordDate` | date | Record date used for freshness filtering. |
-| `valuation` | integer | Declared project valuation in USD. |
+| `valuation` | number | Declared project valuation in USD. |
 | `latitude` | number | Latitude rounded to 2 decimals (about 1 km). |
 | `longitude` | number | Longitude rounded to 2 decimals (about 1 km). |
 | `contractorBusiness` | string | Contractor business name as filed. |
 | `contractor` | string | Value as published by the source. |
 | `permitNumber` | string | Value as published by the source. |
-| `estimatedCost` | integer | Value as published by the source. |
+| `estimatedCost` | number | Value as published by the source. |
 | `sourceUrl` | url | URL of the source feed or portal page the row came from. |
 | `sourcePortal` | string | City open-data portal and dataset id. |
 | `scrapedAt` | datetime | UTC timestamp when the actor fetched the row. |

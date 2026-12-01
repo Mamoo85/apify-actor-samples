@@ -1,6 +1,6 @@
 # Data dictionary: City council agenda items and votes
 
-Files: [`latest.csv`](https://raw.githubusercontent.com/Mamoo85/apify-actor-samples/main/city-council-agendas/latest.csv) and [`latest.json`](https://raw.githubusercontent.com/Mamoo85/apify-actor-samples/main/city-council-agendas/latest.json) (60 rows, refreshed weekly, last pull 2026-11-24T11:40:08Z). The older [`sample.csv`](./sample.csv) is kept as it was.
+Files: [`latest.csv`](https://raw.githubusercontent.com/Mamoo85/apify-actor-samples/main/city-council-agendas/latest.csv) and [`latest.json`](https://raw.githubusercontent.com/Mamoo85/apify-actor-samples/main/city-council-agendas/latest.json) (60 rows, refreshed weekly, last pull 2026-12-01T11:40:09Z). The older [`sample.csv`](./sample.csv) is kept as it was.
 
 Source actor (Apify Store): https://apify.com/transparent_meteorite/city-council-agendas
 Data origin: Legistar public web API (city clerk records)
@@ -24,8 +24,6 @@ Contact details (emails, phones), street addresses and personal-name fields are 
 | `matterType` | string | Matter type, for example Resolution or Bill. |
 | `matterStatus` | string | Status of the matter. |
 | `action` | string | Action taken on the item. |
-| `voteResult` | string | Pass, Fail or empty. |
-| `agendaNote` | string | Agenda note text (truncated). May contain names of officials as published in the public agenda. |
 | `attachmentUrls` | json-string | JSON list of attachment links. |
 | `agendaPdfUrl` | url | Link to the agenda PDF. |
 | `minutesPdfUrl` | url | Link to the minutes PDF. |
