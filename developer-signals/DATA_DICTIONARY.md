@@ -1,6 +1,6 @@
 # Data dictionary: Developer signals: Hacker News, npm and PyPI
 
-Files: [`latest.csv`](https://raw.githubusercontent.com/Mamoo85/apify-actor-samples/main/developer-signals/latest.csv) and [`latest.json`](https://raw.githubusercontent.com/Mamoo85/apify-actor-samples/main/developer-signals/latest.json) (51 rows, refreshed weekly, last pull 2026-12-08T11:40:27Z). The older [`sample.csv`](./sample.csv) is kept as it was.
+Files: [`latest.csv`](https://raw.githubusercontent.com/Mamoo85/apify-actor-samples/main/developer-signals/latest.csv) and [`latest.json`](https://raw.githubusercontent.com/Mamoo85/apify-actor-samples/main/developer-signals/latest.json) (57 rows, refreshed weekly, last pull 2026-12-15T11:40:31Z). The older [`sample.csv`](./sample.csv) is kept as it was.
 
 Source actor (Apify Store): https://apify.com/transparent_meteorite/developer-signals
 Data origin: Hacker News Algolia API, npm registry, PyPI JSON API
