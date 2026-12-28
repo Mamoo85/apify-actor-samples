@@ -2,7 +2,9 @@
 
 Free sample output (6 rows, `sample.csv`) from the Apify actor **shopify-store-leads**.
 
-Actor page: https://apify.com/transparent_meteorite/shopify-store-leads
+Actor page: https://apify.com/transparent_meteorite/shopify-store-leads?fpr=rnmakg
+
+Some links are affiliate links. We may earn a commission, at no extra cost to you.
 
 **Disclosure: I maintain this actor.** This repo is a free sample of its real output so you can judge the columns before running it. Nothing here is a review or endorsement by a third party.
 

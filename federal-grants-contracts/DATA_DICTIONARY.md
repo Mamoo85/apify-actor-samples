@@ -2,9 +2,11 @@
 
 Files: [`latest.csv`](https://raw.githubusercontent.com/Mamoo85/apify-actor-samples/main/federal-grants-contracts/latest.csv) and [`latest.json`](https://raw.githubusercontent.com/Mamoo85/apify-actor-samples/main/federal-grants-contracts/latest.json) (60 rows, refreshed weekly, last pull 2026-12-22T11:40:27Z). The older [`sample.csv`](./sample.csv) is kept as it was.
 
-Source actor (Apify Store): https://apify.com/transparent_meteorite/federal-grants-contracts
+Source actor (Apify Store): https://apify.com/transparent_meteorite/federal-grants-contracts?fpr=rnmakg
 Data origin: Grants.gov and USAspending.gov (U.S. federal open data)
 License: CC0 1.0 (public domain dedication for our compilation). The underlying records are public records or open government data. We dedicate our selection and formatting to the public domain under CC0 1.0.
+
+Some links are affiliate links. We may earn a commission, at no extra cost to you.
 
 Contact details (emails, phones), street addresses and personal-name fields are removed before publishing. Coordinates are rounded to 2 decimals. Text fields are truncated to 300 characters.
 

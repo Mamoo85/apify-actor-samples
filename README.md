@@ -2,11 +2,13 @@
 
 One folder per actor, each with a small `sample.csv` of real output and a README with the column list and data-source notes.
 
-**Disclosure: I maintain all of these actors** (Apify account `transparent_meteorite`). The samples are free to use; the actors are paid pay-per-event tools at https://apify.com/transparent_meteorite
+**Disclosure: I maintain all of these actors** (Apify account `transparent_meteorite`). The samples are free to use; the actors are paid pay-per-event tools at https://apify.com/transparent_meteorite?fpr=rnmakg
+
+Some links are affiliate links. We may earn a commission, at no extra cost to you.
 
 | Actor | Sample | What for |
 |---|---|---|
-| [fmcsa-new-carrier-leads](https://apify.com/transparent_meteorite/fmcsa-new-carrier-leads) | [fmcsa-new-carrier-leads/](./fmcsa-new-carrier-leads/) | FMCSA New Carrier Leads: New Authority Truckers, Email & Phone |
+| [fmcsa-new-carrier-leads](https://apify.com/transparent_meteorite/fmcsa-new-carrier-leads?fpr=rnmakg) | [fmcsa-new-carrier-leads/](./fmcsa-new-carrier-leads/) | FMCSA New Carrier Leads: New Authority Truckers, Email & Phone |
 | [warn-layoff-alerts](https://apify.com/transparent_meteorite/warn-layoff-alerts) | [warn-layoff-alerts/](./warn-layoff-alerts/) | WARN Layoff Notices API: 7 States (TX CA WA OR MD VA NC) $3/1k |
 | [website-tech-stack-detector](https://apify.com/transparent_meteorite/website-tech-stack-detector) | [website-tech-stack-detector/](./website-tech-stack-detector/) | Website Tech Stack Lookup: CMS, Frameworks, Hosting $0.002/site |
 | [ats-open-roles](https://apify.com/transparent_meteorite/ats-open-roles) | [ats-open-roles/](./ats-open-roles/) | Career Site Jobs API: Greenhouse, Lever, Ashby & more | $2/1k |

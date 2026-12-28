@@ -2,9 +2,11 @@
 
 Files: [`latest.csv`](https://raw.githubusercontent.com/Mamoo85/apify-actor-samples/main/workday-jobs-scraper/latest.csv) and [`latest.json`](https://raw.githubusercontent.com/Mamoo85/apify-actor-samples/main/workday-jobs-scraper/latest.json) (60 rows, refreshed weekly, last pull 2026-12-22T11:40:33Z). The older [`sample.csv`](./sample.csv) is kept as it was.
 
-Source actor (Apify Store): https://apify.com/transparent_meteorite/workday-jobs-scraper
+Source actor (Apify Store): https://apify.com/transparent_meteorite/workday-jobs-scraper?fpr=rnmakg
 Data origin: Public Workday career-site job feeds
 License: Free to use, source terms apply. These are facts about publicly posted items (jobs, stories, packages). Free to use for analysis; the text of postings belongs to the original publishers, so check the source terms before republishing it.
+
+Some links are affiliate links. We may earn a commission, at no extra cost to you.
 
 Contact details (emails, phones), street addresses and personal-name fields are removed before publishing. Coordinates are rounded to 2 decimals. Text fields are truncated to 300 characters.
 

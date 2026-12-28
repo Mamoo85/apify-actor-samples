@@ -2,7 +2,9 @@
 
 Free sample output (32 rows, `sample.csv`) from the Apify actor **instagram-reels-scraper**.
 
-Actor page: https://apify.com/transparent_meteorite/instagram-reels-scraper
+Actor page: https://apify.com/transparent_meteorite/instagram-reels-scraper?fpr=rnmakg
+
+Some links are affiliate links. We may earn a commission, at no extra cost to you.
 
 **Disclosure: I maintain this actor.** This repo is a free sample of its real output so you can judge the columns before running it. Nothing here is a review or endorsement by a third party.
 

@@ -2,9 +2,11 @@
 
 Files: [`latest.csv`](https://raw.githubusercontent.com/Mamoo85/apify-actor-samples/main/sec-form-d-funding-leads/latest.csv) and [`latest.json`](https://raw.githubusercontent.com/Mamoo85/apify-actor-samples/main/sec-form-d-funding-leads/latest.json) (60 rows, refreshed weekly, last pull 2026-12-22T11:40:25Z). The older [`sample.csv`](./sample.csv) is kept as it was.
 
-Source actor (Apify Store): https://apify.com/transparent_meteorite/sec-form-d-funding-leads
+Source actor (Apify Store): https://apify.com/transparent_meteorite/sec-form-d-funding-leads?fpr=rnmakg
 Data origin: SEC EDGAR Form D filings
 License: CC0 1.0 (public domain dedication for our compilation). The underlying records are public records or open government data. We dedicate our selection and formatting to the public domain under CC0 1.0.
+
+Some links are affiliate links. We may earn a commission, at no extra cost to you.
 
 Contact details (emails, phones), street addresses and personal-name fields are removed before publishing. Coordinates are rounded to 2 decimals. Text fields are truncated to 300 characters.
 

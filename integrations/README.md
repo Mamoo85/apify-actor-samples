@@ -6,14 +6,16 @@ Ready-to-adapt templates that call eight of my Apify actors on a schedule throug
 
 | Actor | What it returns |
 |---|---|
-| [fmcsa-new-carrier-leads](https://apify.com/transparent_meteorite/fmcsa-new-carrier-leads) | newly authorized US trucking carriers (new ones only each run) |
-| [warn-layoff-alerts](https://apify.com/transparent_meteorite/warn-layoff-alerts) | WARN Act layoff notices, 7 states |
+| [fmcsa-new-carrier-leads](https://apify.com/transparent_meteorite/fmcsa-new-carrier-leads?fpr=rnmakg) | newly authorized US trucking carriers (new ones only each run) |
+| [warn-layoff-alerts](https://apify.com/transparent_meteorite/warn-layoff-alerts?fpr=rnmakg) | WARN Act layoff notices, 7 states |
 | [ats-open-roles](https://apify.com/transparent_meteorite/ats-open-roles) | open jobs from Greenhouse, Lever, Ashby and more |
 | [local-business-leads](https://apify.com/transparent_meteorite/local-business-leads) | local businesses from OpenStreetMap |
 | [website-contact-extractor](https://apify.com/transparent_meteorite/website-contact-extractor) | public business emails, phones, socials from websites |
 | [sec-form-d-funding-leads](https://apify.com/transparent_meteorite/sec-form-d-funding-leads) | recently funded startups (SEC Form D) |
 | [building-permits-leads](https://apify.com/transparent_meteorite/building-permits-leads) | new or changed building permits (monitor mode) |
 | [website-tech-stack-detector](https://apify.com/transparent_meteorite/website-tech-stack-detector) | CMS, frameworks, analytics, hosting per site |
+
+Some links are affiliate links. We may earn a commission, at no extra cost to you.
 
 ## Files
 
