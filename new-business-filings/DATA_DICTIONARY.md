@@ -1,6 +1,6 @@
 # Data dictionary: New business entity filings (CO, NY, OR, CT)
 
-Files: [`latest.csv`](https://raw.githubusercontent.com/Mamoo85/apify-actor-samples/main/new-business-filings/latest.csv) and [`latest.json`](https://raw.githubusercontent.com/Mamoo85/apify-actor-samples/main/new-business-filings/latest.json) (50 rows, refreshed weekly, last pull 2026-12-22T11:40:16Z). The older [`sample.csv`](./sample.csv) is kept as it was.
+Files: [`latest.csv`](https://raw.githubusercontent.com/Mamoo85/apify-actor-samples/main/new-business-filings/latest.csv) and [`latest.json`](https://raw.githubusercontent.com/Mamoo85/apify-actor-samples/main/new-business-filings/latest.json) (60 rows, refreshed weekly, last pull 2026-12-29T11:40:17Z). The older [`sample.csv`](./sample.csv) is kept as it was.
 
 Source actor (Apify Store): https://apify.com/transparent_meteorite/new-business-filings?fpr=rnmakg
 Data origin: State open-data portals (Colorado, New York, Oregon, Connecticut)

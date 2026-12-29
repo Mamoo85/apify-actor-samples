@@ -1,6 +1,6 @@
 # Data dictionary: SEC Form D private placement filings
 
-Files: [`latest.csv`](https://raw.githubusercontent.com/Mamoo85/apify-actor-samples/main/sec-form-d-funding-leads/latest.csv) and [`latest.json`](https://raw.githubusercontent.com/Mamoo85/apify-actor-samples/main/sec-form-d-funding-leads/latest.json) (60 rows, refreshed weekly, last pull 2026-12-22T11:40:25Z). The older [`sample.csv`](./sample.csv) is kept as it was.
+Files: [`latest.csv`](https://raw.githubusercontent.com/Mamoo85/apify-actor-samples/main/sec-form-d-funding-leads/latest.csv) and [`latest.json`](https://raw.githubusercontent.com/Mamoo85/apify-actor-samples/main/sec-form-d-funding-leads/latest.json) (60 rows, refreshed weekly, last pull 2026-12-29T11:40:21Z). The older [`sample.csv`](./sample.csv) is kept as it was.
 
 Source actor (Apify Store): https://apify.com/transparent_meteorite/sec-form-d-funding-leads?fpr=rnmakg
 Data origin: SEC EDGAR Form D filings
@@ -20,6 +20,7 @@ Contact details (emails, phones), street addresses and personal-name fields are 
 | `entityName` | string | Issuer name. |
 | `entityType` | string | Legal entity type. |
 | `jurisdictionOfIncorporation` | string | Jurisdiction of incorporation. |
+| `incorporatedWithinFiveYears` | boolean | Value as published by the source. |
 | `yearOfIncorporation` | integer | Year of incorporation. |
 | `businessCity` | string | Issuer business city. |
 | `issuerState` | string | Issuer business state. |
@@ -33,6 +34,9 @@ Contact details (emails, phones), street addresses and personal-name fields are 
 | `totalRemaining` | integer | Amount remaining in USD. |
 | `offeringIsIndefinite` | boolean | True when the offering amount is indefinite. |
 | `minimumInvestment` | integer | Minimum investment accepted in USD. |
+| `hasNonAccreditedInvestors` | boolean | Value as published by the source. |
+| `securitiesTypes` | json-string | Value as published by the source. |
+| `signatureDate` | date | Value as published by the source. |
 | `numberOfInvestors` | integer | Investors who have invested. |
 | `salesCommissionsUsd` | integer | Sales commissions in USD. |
 | `findersFeesUsd` | integer | Finders fees in USD. |
@@ -40,6 +44,8 @@ Contact details (emails, phones), street addresses and personal-name fields are 
 | `contactTitle` | string | Value as published by the source. |
 | `filingUrl` | url | Link to the filing index on sec.gov. |
 | `primaryDocUrl` | url | Link to the primary document on sec.gov. |
+| `percentSold` | number | Value as published by the source. |
+| `stillRaising` | boolean | Value as published by the source. |
 | `scrapedAt` | datetime | UTC timestamp when the actor fetched the row. |
 
 Disclosure: I maintain the actor above (paid, pay-per-event). This file is a free sample.

@@ -1,6 +1,6 @@
 # Data dictionary: Open jobs from Greenhouse, Lever and Ashby boards
 
-Files: [`latest.csv`](https://raw.githubusercontent.com/Mamoo85/apify-actor-samples/main/ats-open-roles/latest.csv) and [`latest.json`](https://raw.githubusercontent.com/Mamoo85/apify-actor-samples/main/ats-open-roles/latest.json) (40 rows, refreshed weekly, last pull 2026-12-22T11:40:30Z). The older [`sample.csv`](./sample.csv) is kept as it was.
+Files: [`latest.csv`](https://raw.githubusercontent.com/Mamoo85/apify-actor-samples/main/ats-open-roles/latest.csv) and [`latest.json`](https://raw.githubusercontent.com/Mamoo85/apify-actor-samples/main/ats-open-roles/latest.json) (40 rows, refreshed weekly, last pull 2026-12-29T11:40:42Z). The older [`sample.csv`](./sample.csv) is kept as it was.
 
 Source actor (Apify Store): https://apify.com/transparent_meteorite/ats-open-roles?fpr=rnmakg
 Data origin: Public Greenhouse, Lever and Ashby job-board APIs
@@ -41,6 +41,7 @@ Contact details (emails, phones), street addresses and personal-name fields are 
 | `skills` | json-string | Value as published by the source. |
 | `benefits` | json-string | Value as published by the source. |
 | `yearsExperienceMin` | integer | Value as published by the source. |
+| `atsBoardUrl` | url | Value as published by the source. |
 | `scrapedAt` | datetime | UTC timestamp when the actor fetched the row. |
 
 Disclosure: I maintain the actor above (paid, pay-per-event). This file is a free sample.

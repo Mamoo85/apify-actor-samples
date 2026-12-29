@@ -1,6 +1,6 @@
 # Data dictionary: New US trucking carriers (FMCSA census)
 
-Files: [`latest.csv`](https://raw.githubusercontent.com/Mamoo85/apify-actor-samples/main/fmcsa-new-carrier-leads/latest.csv) and [`latest.json`](https://raw.githubusercontent.com/Mamoo85/apify-actor-samples/main/fmcsa-new-carrier-leads/latest.json) (60 rows, refreshed weekly, last pull 2026-12-22T11:40:17Z). The older [`sample.csv`](./sample.csv) is kept as it was.
+Files: [`latest.csv`](https://raw.githubusercontent.com/Mamoo85/apify-actor-samples/main/fmcsa-new-carrier-leads/latest.csv) and [`latest.json`](https://raw.githubusercontent.com/Mamoo85/apify-actor-samples/main/fmcsa-new-carrier-leads/latest.json) (60 rows, refreshed weekly, last pull 2026-12-29T11:40:08Z). The older [`sample.csv`](./sample.csv) is kept as it was.
 
 Source actor (Apify Store): https://apify.com/transparent_meteorite/fmcsa-new-carrier-leads?fpr=rnmakg
 Data origin: FMCSA Motor Carrier Census (U.S. DOT)
@@ -24,6 +24,8 @@ Contact details (emails, phones), street addresses and personal-name fields are 
 | `carrier_operation_label` | string | Plain-language label of carrier_operation. |
 | `registered_date` | string | Registration date as YYYYMMDD. |
 | `safer_url` | url | Link to the public FMCSA SAFER company snapshot. |
+| `mc_number` | string | Motor carrier (MC) docket number, if issued. |
+| `mc_status` | string | Status of the MC docket. |
 | `census_status` | string | Census status of the carrier. |
 | `registered_date_iso` | date | Registration date as ISO date. |
 | `county_code` | string | County code reported in the census. |
@@ -44,5 +46,13 @@ Contact details (emails, phones), street addresses and personal-name fields are 
 | `operation_type` | string | Value as published by the source. |
 | `age_in_days` | integer | Value as published by the source. |
 | `lead_score` | integer | Value as published by the source. |
+| `lead_event` | string | Value as published by the source. |
+| `lead_event_date` | date | Value as published by the source. |
+| `liability_insurance_required` | integer | Value as published by the source. |
+| `liability_insurance_on_file` | integer | Value as published by the source. |
+| `cargo_insurance_on_file` | boolean | Value as published by the source. |
+| `bond_on_file` | boolean | Value as published by the source. |
+| `source_file` | string | Value as published by the source. |
+| `company_details_date` | date | Value as published by the source. |
 
 Disclosure: I maintain the actor above (paid, pay-per-event). This file is a free sample.

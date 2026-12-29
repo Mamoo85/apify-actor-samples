@@ -1,6 +1,6 @@
 # Data dictionary: Jobs from Workday career sites
 
-Files: [`latest.csv`](https://raw.githubusercontent.com/Mamoo85/apify-actor-samples/main/workday-jobs-scraper/latest.csv) and [`latest.json`](https://raw.githubusercontent.com/Mamoo85/apify-actor-samples/main/workday-jobs-scraper/latest.json) (60 rows, refreshed weekly, last pull 2026-12-22T11:40:33Z). The older [`sample.csv`](./sample.csv) is kept as it was.
+Files: [`latest.csv`](https://raw.githubusercontent.com/Mamoo85/apify-actor-samples/main/workday-jobs-scraper/latest.csv) and [`latest.json`](https://raw.githubusercontent.com/Mamoo85/apify-actor-samples/main/workday-jobs-scraper/latest.json) (30 rows, refreshed weekly, last pull 2026-12-29T11:40:56Z). The older [`sample.csv`](./sample.csv) is kept as it was.
 
 Source actor (Apify Store): https://apify.com/transparent_meteorite/workday-jobs-scraper?fpr=rnmakg
 Data origin: Public Workday career-site job feeds
@@ -26,6 +26,7 @@ Contact details (emails, phones), street addresses and personal-name fields are 
 | `postedDaysAgo` | integer | Days since posting. |
 | `jobReqId` | string | Requisition id. |
 | `url` | url | Link to the record at the source. |
+| `applyUrl` | url | Value as published by the source. |
 | `salaryText` | string | Salary text as published. |
 | `salaryMin` | integer | Lower end of the posted salary range (number, in salaryCurrency per salaryPeriod). Empty when not disclosed. |
 | `salaryMax` | integer | Upper end of the posted salary range. Empty when not disclosed. |
@@ -40,6 +41,7 @@ Contact details (emails, phones), street addresses and personal-name fields are 
 | `regions` | json-string | Value as published by the source. |
 | `countries` | json-string | Value as published by the source. |
 | `organizationLogoUrl` | url | Value as published by the source. |
+| `applicationDeadline` | date | Value as published by the source. |
 | `hiringEntity` | string | Hiring legal entity. |
 | `careerSiteUrl` | url | Career site URL. |
 | `workdayTenant` | string | Workday tenant name. |

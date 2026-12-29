@@ -1,6 +1,6 @@
 # Data dictionary: Developer signals: Hacker News, npm and PyPI
 
-Files: [`latest.csv`](https://raw.githubusercontent.com/Mamoo85/apify-actor-samples/main/developer-signals/latest.csv) and [`latest.json`](https://raw.githubusercontent.com/Mamoo85/apify-actor-samples/main/developer-signals/latest.json) (52 rows, refreshed weekly, last pull 2026-12-22T11:41:27Z). The older [`sample.csv`](./sample.csv) is kept as it was.
+Files: [`latest.csv`](https://raw.githubusercontent.com/Mamoo85/apify-actor-samples/main/developer-signals/latest.csv) and [`latest.json`](https://raw.githubusercontent.com/Mamoo85/apify-actor-samples/main/developer-signals/latest.json) (52 rows, refreshed weekly, last pull 2026-12-29T11:40:37Z). The older [`sample.csv`](./sample.csv) is kept as it was.
 
 Source actor (Apify Store): https://apify.com/transparent_meteorite/developer-signals?fpr=rnmakg
 Data origin: Hacker News Algolia API, npm registry, PyPI JSON API
@@ -36,9 +36,11 @@ Contact details (emails, phones), street addresses and personal-name fields are 
 | `commentCount` | integer | Value as published by the source. |
 | `requiresPython` | string | Python version constraint (PyPI). |
 | `latestReleaseAt` | datetime | Time of the latest release. |
+| `pointsPerHour` | number | Value as published by the source. |
 | `downloadsLastDay` | integer | Downloads in the last day. |
 | `downloadsLastWeek` | integer | Downloads in the last week. |
 | `downloadsLastMonth` | integer | Downloads in the last month. |
+| `downloadsTrendPercent` | number | Value as published by the source. |
 | `found` | boolean | True when the package was found. |
 | `matchedQueries` | json-string | JSON list of queries the row matched. |
 
